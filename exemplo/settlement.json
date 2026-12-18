@@ -1,0 +1,10 @@
+{
+  "body": "mars",
+  "crew": 24,
+  "days": 900,
+  "water_recovery": 0.94,
+  "air_recovery": 0.91,
+  "food_local": 0.55,
+  "power_kw": 95,
+  "shielding_m": 1.8
+}
